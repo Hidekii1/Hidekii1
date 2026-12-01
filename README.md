@@ -11,10 +11,9 @@
 ## 📌 About Me
 - 🔭 I’m currently working on my portfolio and mobile app
 - 🌱 I’m currently learning Rust and C++
-<!-- - 🤔 I’m looking for help with... nothing at the moment -->
 - 💬 Ask me about Linux and Windows, React, MongoDB
 - ⚡ Fun fact: Play VALORANT :)
-
+<!-- - 🤔 I’m looking for help with... nothing at the moment -->
 
 <img align="right" alt="GIF" width="16%" src="./assets/spotify.gif" />
 
