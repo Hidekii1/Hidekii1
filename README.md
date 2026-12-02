@@ -28,8 +28,8 @@
 
 ## 📊 GitHub Stats & Trophies
 <div align="center">
-  <a href="https://awesome-github-stats.azurewebsites.net/index.html??cardType=github&theme=synthwave&fontFamily=Arima&preferLogin=true">
-    <img  alt="Hidekii1's GitHub Stats" src="https://awesome-github-stats.azurewebsites.net/user-stats/Hidekii1?cardType=github&theme=synthwave&fontFamily=Arima&preferLogin=true" />
+  <a href="https://github-stats-extended.vercel.app/">
+    <img alt="Hidekii1's GitHub Stats" src="https://github-stats-extended.vercel.app/api?username=Hidekii1&amp;theme=synthwave&amp;show_icons=true&amp;include_all_commits=true&amp;hide=contribs&amp;show=all_time_contribs&amp;rank_icon=github&amp;card_width=450&amp;custom_title=Hidekii1%27s%20GitHub%20Stats" />
   </a>
 </div>
 
