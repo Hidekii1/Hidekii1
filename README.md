@@ -26,12 +26,14 @@
 - Web Development and Cybersecurity
 
 
-## 📊 GitHub Stats & Trophies
+## 📊 GitHub Stats
 <div align="center">
   <a href="https://github-stats-extended.vercel.app/">
     <img alt="Hidekii1's GitHub Stats" src="https://github-stats-extended.vercel.app/api?username=Hidekii1&amp;theme=synthwave&amp;show_icons=true&amp;include_all_commits=true&amp;hide=contribs&amp;show=all_time_contribs&amp;rank_icon=github&amp;card_width=450&amp;custom_title=Hidekii1%27s%20GitHub%20Stats" />
   </a>
 </div>
+
+---
 
 <div align="center">
   <a href="https://git.io/streak-stats">
@@ -71,13 +73,16 @@
 <p align="center">
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original.svg" alt="MySQL" width="48" height="48" style="margin: 4px;" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mariadb/mariadb-original.svg" alt="MySQL" width="48" height="48" style="margin: 4px;" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/postgresql/postgresql-original.svg" alt="MySQL" width="48" height="48" style="margin: 4px;" />
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original.svg" alt="MongoDB" width="48" height="48" style="margin: 4px;" />
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/redis/redis-original.svg" alt="Redis" width="48" height="48" style="margin: 4px;" />
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/sqlite/sqlite-original.svg" alt="Redis" width="48" height="48" style="margin: 4px;" />
 </p>
 
 > ## DevOps & Cloud
 <p align="center">
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original.svg" alt="Docker" width="48" height="48" style="margin: 4px;" />
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/kubernetes/kubernetes-original.svg" alt="Docker" width="48" height="48" style="margin: 4px;" />
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/amazonwebservices/amazonwebservices-original.svg" alt="Docker" width="48" height="48" style="margin: 4px;" />
 </p>
 
 > ## Tools
